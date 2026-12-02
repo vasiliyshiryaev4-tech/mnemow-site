@@ -1,0 +1,17 @@
+# MNEMOW
+
+> MNEMOW builds the rhizomatic performance platform: a marketing mix designed as a network, where audiences emerge from signals and are proven with incrementality tests.
+
+MNEMOW develops Rhizomatic Performance Marketing: a marketing mix designed as a network, where audiences emerge from signals and are validated with incrementality tests. The product is the MNEMOW Platform (signal graph, emergence engine, rhizome planner, activation, incrementality lab, GEO visibility).
+
+## Key pages
+- [Platform](https://vasiliyshiryaev4-tech.github.io/mnemow-site/platform): the product, architecture, modules and pilot
+- [Proof](https://vasiliyshiryaev4-tech.github.io/mnemow-site/proof): public growth log of our own site
+- [Research](https://vasiliyshiryaev4-tech.github.io/mnemow-site/research): rhizonomic marketing science research programme
+- [Solutions](https://vasiliyshiryaev4-tech.github.io/mnemow-site/solutions): services
+- [Founder](https://vasiliyshiryaev4-tech.github.io/mnemow-site/founder): expert profile
+
+## Articles
+- [Rhizomatic Performance Marketing: From Funnel to Network](https://vasiliyshiryaev4-tech.github.io/mnemow-site/rhizomatic-performance-marketing): Why performance marketing should be designed as a network where audiences emerge — and what that changes in practice.
+- [GEO Basics: How to Become a Source for AI Answers](https://vasiliyshiryaev4-tech.github.io/mnemow-site/generative-engine-optimization-basics): What is known about how generative engines select and cite sources, what can be measured today and what cannot be promised.
+- [Devlog #1: Building MNEMOW in Public](https://vasiliyshiryaev4-tech.github.io/mnemow-site/devlog-01-building-mnemow-in-public): We are building a rhizomatic performance platform and using our own website as the first experiment. Here is the plan and the baseline.
