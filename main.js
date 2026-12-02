@@ -71,3 +71,12 @@
     });
   }
 })();
+
+/* Embedded in Tilda (iframe): report the current path so the parent page shows a clean URL */
+(() => {
+  if (window.parent === window) return;
+  const base = '/mnemow-site/';
+  let path = location.pathname.startsWith(base) ? location.pathname.slice(base.length) : location.pathname.replace(/^\//, '');
+  path = path.replace(/\.html$/, '').replace(/^index$/, '');
+  try { window.parent.postMessage({ mnemowPath: path, hash: location.hash, title: document.title }, '*'); } catch (_) {}
+})();
