@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vasiliyshiryaev4-tech.github.io/mnemow-site/sitemap.xml
